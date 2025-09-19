@@ -1,0 +1,56 @@
+ .hero-container{
+    width: 100%;
+    max-width: 70%;
+    margin: auto;
+    display: flex;
+    margin-top: 3.2rem ;
+}
+
+.main-container{
+    width: 280px;
+    height: 400px;
+    display: flex;
+    position: relative;
+    margin: auto;
+    background-color:whitesmoke;
+    border-radius: 10px;
+     box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.poster-container{
+    width: 230px;
+    position: absolute;
+    display: flex;
+    left: 15px;
+    top: -19px;
+}
+.poster-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ticket-container {
+  text-align: center;
+  padding: 10px;
+  position: absolute;
+  top: 352px;
+  background-color: black;
+  color: white;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  width: 100%;
+  margin: 0%;
+}
+
+.ticket_buy-btn {
+  border: none;
+  padding: 2px 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  
+}
+
+
+

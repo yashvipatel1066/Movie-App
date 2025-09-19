@@ -1,0 +1,55 @@
+.footer{
+    display: flex;
+    background-color:rgb(38, 37, 37);
+    color: white;
+    flex-direction: column;
+    padding-top: 10px ;
+}
+
+.footer-first{
+    display: flex;
+    padding: 30px;
+    justify-content: space-around;
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: start;
+}
+
+.logo{
+    font-size: 20px;
+}
+
+.card-2,
+.card-3,
+.card-4{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-4 input{
+    background-color: black;
+    color: white;
+    border-bottom: 2px solid white;
+    padding: 7px;
+
+}
+.footer-second{
+    background-color:rgb(38, 37, 37);
+    color: gray;
+    border-top: 2px solid rgb(56, 54, 54);
+    
+    text-align: center;
+    margin: 0%;
+    padding: 5px;
+}
+
+.footer-second p{
+    font-size: 15px;
+    text-align: center;
+    
+}
